@@ -32,6 +32,23 @@ article {
     margin: auto;
   }
 
+  table {
+    width: 100%;
+    margin: 1.5rem 0;
+    vertical-align: $table-cell-vertical-align;
+    border-color: $table-border-color;
+
+    > :not(caption) > * > * {
+      padding: $table-cell-padding-y $table-cell-padding-x;
+      border-bottom-width: $table-border-width;
+    }
+
+    > thead {
+      vertical-align: bottom;
+      border-bottom: calc(#{$table-border-width} * 2) solid $table-group-separator-color;
+    }
+  }
+
   blockquote {
     @include color-mode(light) {
       color: $secondary-text-emphasis;
