@@ -5,7 +5,7 @@ choco install fnm
 ```
 
 ```shell
-fnm install latest
+fnm install --latest
 ```
 
 ```shell
